@@ -4,7 +4,7 @@ An interactive Power BI dashboard for exploring Motorola mobile sales performanc
 
 ## Dashboard Preview
 
-![Motorola Mobile Sales Dashboard](assets/dashboard-preview.jpg)
+![Motorola Mobile Sales Dashboard](dashboard-preview.jpg)
 
 ## Dashboard Highlights
 
